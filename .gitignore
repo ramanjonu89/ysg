@@ -23,11 +23,10 @@ storage/framework/
 storage/firebase/
 
 .env
-.env.example
 firebase-credentials.json
 *firebase*.json
 !config/firebase.php
-Homestead.yaml 
+Homestead.yaml
 Homestead.json
 /.vagrant
 .phpunit.result.cache
