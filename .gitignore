@@ -1,4 +1,4 @@
-#PhpStorm
+fatal: Unable to create 'C:/xampp/htdocs/ysg/.git/index.lock': File exists.#PhpStorm
 .idea
 
 /vendor/
@@ -13,6 +13,7 @@ app/storage/
 # Laravel 5 & Lumen specific
 public/storage
 public/hot
+public/ysg-reference
 
 # Laravel 5 & Lumen specific with changed public path
 public_html/storage

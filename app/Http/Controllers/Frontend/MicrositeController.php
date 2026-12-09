@@ -46,7 +46,7 @@ class MicrositeController extends Controller
 
         $products = $this->shopService->getProducts($shop);
 
-        $allBrandsAndCategories = DB::table('view_product_full')
+        $allBrandsAndCategories = DB::table('products')
             ->where('published', 1)
             ->where('user_id', $shop->user->id)
             ->select(['category_id', 'brand_id'])
@@ -94,4 +94,3 @@ class MicrositeController extends Controller
         return view('frontend.microsite.page', compact('content'));
     }
 }
-
