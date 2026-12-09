@@ -106,8 +106,6 @@
         <!-- Custom style -->
         <link type="text/css" href="{{ static_asset_with_version('frontend/css/custom-style.css') }}" rel="stylesheet"
               media="all">
-        <link type="text/css" href="{{ static_asset_with_version('frontend/css/ysg-reference.css') }}" rel="stylesheet"
-              media="all">
     @yield('css')
     <!-- jQuery -->
         <script src="{{ static_asset_with_version('frontend/js/vendor/jquery.min.js') }}"></script>

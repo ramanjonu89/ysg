@@ -482,7 +482,7 @@ return [
 
         'Socialite' => Laravel\Socialite\Facades\Socialite::class,
 
-        'PDF' => Barryvdh\DomPDF\Facade::class,
+        'PDF' => Barryvdh\DomPDF\Facade\Pdf::class,
 
         'Nexmo' => Nexmo\Laravel\Facade\Nexmo::class,
 

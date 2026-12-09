@@ -7,7 +7,11 @@
 	<style media="all">
 		@font-face {
 			font-family: 'Roboto';
-			src: url("{{ my_asset('fonts/Roboto-Regular.ttf') }}") format("truetype");
+			/* Read the font off local disk, not over HTTP: dompdf fetching the
+			   app's own URL fails wherever PHP cannot reach the web server
+			   (separate containers, queue workers), and the font then silently
+			   falls back to Times. The file ships in public/. */
+			src: url("{{ public_path('fonts/Roboto-Regular.ttf') }}") format("truetype");
 			font-weight: normal;
 			font-style: normal;
 		}

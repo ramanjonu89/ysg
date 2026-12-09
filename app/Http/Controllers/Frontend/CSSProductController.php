@@ -365,7 +365,7 @@ class CSSProductController extends Controller
             $products = $productQuery
                 ->paginate(24)
                 ->appends(request()->query());
-            $allBrandsAndCategories = DB::table('products')
+            $allBrandsAndCategories = DB::table('view_product_full')
                 ->where('published', 1)
                 ->where('user_id', $shop->user->id)
                 ->select(['category_id', 'brand_id'])
@@ -411,3 +411,4 @@ class CSSProductController extends Controller
         abort(404);
     }
 }
+

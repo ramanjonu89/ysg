@@ -1,4 +1,4 @@
-fatal: Unable to create 'C:/xampp/htdocs/ysg/.git/index.lock': File exists.#PhpStorm
+#PhpStorm
 .idea
 
 /vendor/
@@ -8,12 +8,10 @@ yarn-error.log
 
 # Laravel 4 specific
 bootstrap/compiled.php
-app/storage/
+
 
 # Laravel 5 & Lumen specific
-public/storage
 public/hot
-public/ysg-reference
 
 # Laravel 5 & Lumen specific with changed public path
 public_html/storage
@@ -31,22 +29,10 @@ Homestead.yaml
 Homestead.json
 /.vagrant
 .phpunit.result.cache
-public/uploads
-public/js
-public/css
-public/img
-public/fonts
-public/download
-public/assets
-public/invoices
-public/logs
-public/newsletter
-public/plugins
-public/shop
-public/images
 package-lock.json
 public/mix-manifest.json
 package-lock.json
 public/frontend/*
-
+.env.example
+.env
 .DS_Store
