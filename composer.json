@@ -11,7 +11,7 @@
         "babenkoivan/elastic-migrations": "v2.0.1",
         "babenkoivan/elastic-scout-driver": "v2.0.0",
         "babenkoivan/elastic-scout-driver-plus": "v3.5.1",
-        "barryvdh/laravel-dompdf": "^0.8.2",
+        "barryvdh/laravel-dompdf": "^2.2",
         "darkaonline/l5-swagger": "^8.6",
         "doctrine/dbal": "^2.12.1",
         "fideloper/proxy": "^4.0",

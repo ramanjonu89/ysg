@@ -8,7 +8,11 @@
     <style media="all">
         @font-face {
             font-family: 'Helvetica_Neue_LT_Pro';
-            src: url("{{ my_asset('assets/fonts/helvetica/helvetica_neue.ttf') }}") format("truetype");
+            /* Read the font off local disk, not over HTTP: dompdf fetching the
+               app's own URL fails wherever PHP cannot reach the web server
+               (separate containers, queue workers), and the font then silently
+               falls back to Times. The file ships in public/. */
+            src: url("{{ public_path('assets/fonts/helvetica/helvetica_neue.ttf') }}") format("truetype");
             font-weight: normal;
             font-style: normal;
         }
@@ -236,7 +240,11 @@
                 </tbody>
             </table>
         </div>
-        <div style="padding:0 1.5rem; display:block;width:100%;position:relative;z-index:99999;">
+        {{-- No width:100% here: the div already fills its parent, and dompdf 2.x
+             applies the CSS content-box model correctly, so width:100% plus the
+             horizontal padding made this block 3rem wider than the page and
+             clipped the right-hand amounts. --}}
+        <div style="padding:0 1.5rem; display:block;position:relative;z-index:99999;">
             <table style="width: 40%;margin-left:auto;" class="text-right sm-padding small strong">
                 <tbody>
                     <tr>

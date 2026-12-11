@@ -60,7 +60,7 @@ class CheckoutService
                 'isHtml5ParserEnabled' => true, 'isRemoteEnabled' => true,
                 'logOutputFile' => storage_path('logs/log.htm'),
                 'tempDir' => storage_path('logs/')
-            ])->loadView('invoices.customer_invoice', compact('order'));
+            ], true)->loadView('invoices.customer_invoice', compact('order'));
             $output = $pdf->output();
             file_put_contents('invoices/' . 'Order#' . $order->code . '.pdf', $output);
         } catch (Throwable $e) {

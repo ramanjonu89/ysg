@@ -86,7 +86,7 @@ class SplitOrderController extends Controller
             'isHtml5ParserEnabled' => true, 'isRemoteEnabled' => true,
             'logOutputFile' => storage_path('logs/log.htm'),
             'tempDir' => storage_path('logs/')
-        ])->loadView('invoices.split_order_invoice', [
+        ], true)->loadView('invoices.split_order_invoice', [
             'order' => $parentOrder,
             'shippingAddress' => $shippingAddress,
             'splitOrder' => $order,

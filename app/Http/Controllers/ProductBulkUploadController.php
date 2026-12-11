@@ -36,7 +36,7 @@ class ProductBulkUploadController extends Controller
             'isHtml5ParserEnabled' => true, 'isRemoteEnabled' => true,
             'logOutputFile' => storage_path('logs/log.htm'),
             'tempDir' => storage_path('logs/')
-        ])->loadView('downloads.category', compact('categories'));
+        ], true)->loadView('downloads.category', compact('categories'));
 
         return $pdf->download('category.pdf');
     }
@@ -48,7 +48,7 @@ class ProductBulkUploadController extends Controller
             'isHtml5ParserEnabled' => true, 'isRemoteEnabled' => true,
             'logOutputFile' => storage_path('logs/log.htm'),
             'tempDir' => storage_path('logs/')
-        ])->loadView('downloads.sub_category', compact('sub_categories'));
+        ], true)->loadView('downloads.sub_category', compact('sub_categories'));
 
         return $pdf->download('sub_category.pdf');
     }
@@ -60,7 +60,7 @@ class ProductBulkUploadController extends Controller
             'isHtml5ParserEnabled' => true, 'isRemoteEnabled' => true,
             'logOutputFile' => storage_path('logs/log.htm'),
             'tempDir' => storage_path('logs/')
-        ])->loadView('downloads.sub_sub_category', compact('sub_sub_categories'));
+        ], true)->loadView('downloads.sub_sub_category', compact('sub_sub_categories'));
 
         return $pdf->download('sub_sub_category.pdf');
     }
@@ -72,7 +72,7 @@ class ProductBulkUploadController extends Controller
             'isHtml5ParserEnabled' => true, 'isRemoteEnabled' => true,
             'logOutputFile' => storage_path('logs/log.htm'),
             'tempDir' => storage_path('logs/')
-        ])->loadView('downloads.brand', compact('brands'));
+        ], true)->loadView('downloads.brand', compact('brands'));
 
         return $pdf->download('brands.pdf');
     }
@@ -84,7 +84,7 @@ class ProductBulkUploadController extends Controller
             'isHtml5ParserEnabled' => true, 'isRemoteEnabled' => true,
             'logOutputFile' => storage_path('logs/log.htm'),
             'tempDir' => storage_path('logs/')
-        ])->loadView('downloads.user', compact('users'));
+        ], true)->loadView('downloads.user', compact('users'));
 
         return $pdf->download('user.pdf');
     }
